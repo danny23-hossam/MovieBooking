@@ -1,0 +1,48 @@
+ body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+}
+
+.seatingchart {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+
+.seat {
+background-color: gray;
+padding: 20px;
+margin: 15px;
+text-align: center;
+transition: transform ease-in-out 1s;
+}
+.seat:hover{
+  background-color: darkgray;
+  transform: scale(1.03);
+}
+.booked{
+    color:white;
+    background-color: red;
+}
+
+.btn{
+  background: linear-gradient(to right, #ff4141, #ee0979);
+   color: white;
+    padding:  13px;
+     border: none; 
+     border-radius: 8px;
+      font-weight: bold;
+       cursor: pointer;
+       transition: transform ease-in-out 1s;
+}
+.btn:hover{
+ 
+  
+    transform: scale(1.03);
+}
+
